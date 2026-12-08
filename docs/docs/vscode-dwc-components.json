@@ -1997,6 +1997,10 @@
           "description": "When true, the control will open the picker automatically when the user start\ninteracting with the control by click, pressing Enter or arrow keys."
         },
         {
+          "name": "calendar-hotkey",
+          "description": "The hotkey that opens the calendar while the control has focus (for instance, ctrl+p). Separate several hotkeys with a comma."
+        },
+        {
           "name": "calendar-icon-visible",
           "description": "When true, the input will show an icon to toggle the calendar."
         },

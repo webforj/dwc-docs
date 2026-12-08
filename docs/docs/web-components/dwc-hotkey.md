@@ -40,6 +40,7 @@ Some properties reflect their values to attributes and vice versa. This means th
 
 ## Dependent Components
 
+- [dwc-datefield](web-components/dwc-datefield.md)
 - [dwc-menuitem](web-components/dwc-menuitem.md)
 
 

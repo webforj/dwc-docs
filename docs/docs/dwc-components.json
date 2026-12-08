@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T09:43:18",
+  "timestamp": "2026-12-08T09:41:13",
   "compiler": {
     "name": "@stencil/core",
     "version": "4.45.4",
@@ -12778,6 +12778,35 @@
           "setter": false
         },
         {
+          "name": "calendarHotkey",
+          "type": "string",
+          "complexType": {
+            "original": "string",
+            "resolved": "string",
+            "references": {}
+          },
+          "mutable": false,
+          "attr": "calendar-hotkey",
+          "reflectToAttr": false,
+          "docs": "The hotkey that opens the calendar while the control has focus (for instance, ctrl+p). Separate several hotkeys with a comma.",
+          "docsTags": [
+            {
+              "name": "default",
+              "text": "''"
+            }
+          ],
+          "default": "''",
+          "values": [
+            {
+              "type": "string"
+            }
+          ],
+          "optional": false,
+          "required": false,
+          "getter": false,
+          "setter": false
+        },
+        {
           "name": "calendarIconVisible",
           "type": "boolean",
           "complexType": {
@@ -14679,12 +14708,14 @@
       "states": [],
       "dependents": [],
       "dependencies": [
+        "dwc-hotkey",
         "dwc-icon-button",
         "dwc-alert",
         "dwc-alert-popover"
       ],
       "dependencyGraph": {
         "dwc-datefield": [
+          "dwc-hotkey",
           "dwc-icon-button",
           "dwc-alert",
           "dwc-alert-popover"
@@ -24370,10 +24401,14 @@
       "parts": [],
       "states": [],
       "dependents": [
+        "dwc-datefield",
         "dwc-menuitem"
       ],
       "dependencies": [],
       "dependencyGraph": {
+        "dwc-datefield": [
+          "dwc-hotkey"
+        ],
         "dwc-menuitem": [
           "dwc-hotkey"
         ]
