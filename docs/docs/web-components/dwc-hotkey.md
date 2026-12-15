@@ -42,6 +42,7 @@ Some properties reflect their values to attributes and vice versa. This means th
 
 - [dwc-datefield](web-components/dwc-datefield.md)
 - [dwc-menuitem](web-components/dwc-menuitem.md)
+- [dwc-timefield](web-components/dwc-timefield.md)
 
 
 ----------------------------------------------

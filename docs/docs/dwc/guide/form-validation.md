@@ -59,6 +59,7 @@ If the data entered in a form field follows all of the rules specified by the va
 |  `pattern`     |    Specifies a [regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) that defines a pattern the entered data needs to follow.   |
 |  `min`          |  Specifies the minimum value allowed for the form control. Must be a julian date. |
 |  `max`          |  Specifies the maximum value allowed for the form control. Must be a julian date. |
+|  `maxlength`    |  Specifies the maximum length (number of characters) of the value. |
 
 ?> **Note** `pattern` is applied on the masked value of the input (the value is a string not a julian number)
 
@@ -70,6 +71,7 @@ If the data entered in a form field follows all of the rules specified by the va
 |  `pattern`      |  Specifies a [regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) that defines a pattern the entered data needs to follow.   |
 |  `min`          |  Specifies the minimum value allowed for the form control. Must be a number between 0 and 24. |
 |  `max`          |  Specifies the maximum value allowed for the form control. Must be a number between 0 and 24. |
+|  `maxlength`    |  Specifies the maximum length (number of characters) of the value. |
 
 ?> **Note** `pattern` is applied on the masked value of the input (the value is a string not a number).
 

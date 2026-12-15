@@ -2131,7 +2131,7 @@
         },
         {
           "name": "textual-date-parsing",
-          "description": "When true, enables parsing of textual day and month names (e.g., \"Monday\", \"September\")."
+          "description": "When true, enables parsing of textual day and month names (e.g., \"Monday\", \"September\").\nA mask that shows a day or month name always parses them."
         },
         {
           "name": "toggle-calendar-on-enter",
@@ -6450,6 +6450,10 @@
           "description": "The maximum allowed time as number.\nWhen the value is negative, there is no maximum time."
         },
         {
+          "name": "maxlength",
+          "description": "Maximum length (number of characters) of value"
+        },
+        {
           "name": "min",
           "description": "The minimum time allowed time as number.\nWhen the value is negative, there is no minimum time."
         },
@@ -6468,6 +6472,10 @@
         {
           "name": "picker-distance",
           "description": "The distance in pixels to offset the picker away from the control."
+        },
+        {
+          "name": "picker-hotkey",
+          "description": "The hotkey that opens the picker while the control has focus (for instance, ctrl+p). Separate several hotkeys with a comma."
         },
         {
           "name": "picker-icon-visible",
