@@ -1,8 +1,6 @@
-use com.basis.dwc.swing.laf.DwcLookAndFeel
 use com.basis.dwc.swing.laf.ButtonTheme
 use javax.swing.JComponent
 
-javax.swing.UIManager@.setLookAndFeel(new DwcLookAndFeel@())
 gui! = BBjAPI().openSysGui("X0")
 window! = gui!.addWindow(80, 80, 384, 190, "Delivery address", $00090083$)
 email! = window!.addEditBox(101, 16, 12, 352, 52, "", $$)

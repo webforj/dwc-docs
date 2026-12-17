@@ -874,6 +874,15 @@ video {
 }
 
 /* Keep Order Desk previews in light/dark pairs, even on narrow screens. */
+.swing-guides section {
+  display: block;
+  margin-top: 1.5rem;
+}
+
+.swing-guides section h3 {
+  margin: 0;
+}
+
 .swing-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -905,7 +914,7 @@ video {
 }
 
 @media (max-width: 32rem) {
-  body[data-page="swing/downloads.md"] .markdown-section :is(th, td) {
+  body[data-page="swing/java/downloads.md"] .markdown-section :is(th, td) {
     padding: .5rem .3rem;
     letter-spacing: normal;
     overflow-wrap: anywhere;

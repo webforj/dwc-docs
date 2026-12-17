@@ -12,7 +12,7 @@
   <script nomodule src="//cdn.webforj.com/next/dwc-ui.js"></script>
 
   <link rel="stylesheet" href="//cdn.webforj.com/next/dwc-ui.css" />
-  <link rel="stylesheet" href="docsify/theme.css?v=433c6c908b" />
+  <link rel="stylesheet" href="docsify/theme.css?v=291d9f3148" />
   <link rel="stylesheet" href="docsify/theme-toggle/theme-toggle.css" />
   <link rel="stylesheet" href="docsify/version-selector/version-selector.css" />
   <link rel="stylesheet" href="docsify/code-block.css?v=3d90e26cb6" />
@@ -41,6 +41,30 @@
     if (!window.location.hash || window.location.hash === '#/') {
       history.replaceState(null, '', location.pathname + location.search + '#/dwc/');
     }
+
+    // Keep published Swing bookmarks on the corresponding guide, including section links.
+    function resolveSwingGuide() {
+      const root = location.hash.match(/^#\/swing(\?.*)?$/);
+      const guide = location.hash.match(/^#\/swing\/(java|bbj)\/?$/);
+      if (root || guide) {
+        const path = root ? root[1] || '' : guide[1] + '/setup';
+        history.replaceState(history.state, '', '#/swing/' + path);
+        return;
+      }
+      const match = location.hash.match(/^#\/swing\/(bbj|getting-started|themes|client-properties|limitations|order-desk|downloads)(?:\.md)?\/?(\?.*)?$/);
+      if (!match) return;
+      const [, page, query = ''] = match;
+      const routes = {
+        bbj: /id=(try-the-delivery-address-form|_[134]-)/.test(query) ? 'bbj/delivery' : 'bbj/setup',
+        'getting-started': query.includes('id=run-the-java-form') ? 'java/delivery' : 'java/setup',
+        limitations: query.includes('id=which-appearance-settings-belong-to-bbj') ? 'bbj/themes'
+          : query.includes('id=show-a-message-in-bbj')
+          ? 'bbj/dialogs' : 'java/dialogs',
+      };
+      history.replaceState(history.state, '', '#/swing/' + (routes[page] || 'java/' + page) + query);
+    }
+    resolveSwingGuide();
+    window.addEventListener('hashchange', resolveSwingGuide);
   </script>
   <script>
     window.$docsify = {
