@@ -4444,7 +4444,7 @@
         },
         {
           "name": "dot",
-          "description": "A char which will be used as a decimal separator."
+          "description": "A char which will be used as a decimal separator in the displayed value. While editing, the decimal separator of the browser is used."
         },
         {
           "name": "expanse",

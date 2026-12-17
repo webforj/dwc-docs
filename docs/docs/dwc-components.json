@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T12:14:04",
+  "timestamp": "2026-12-17T12:39:37",
   "compiler": {
     "name": "@stencil/core",
     "version": "4.45.4",
@@ -33213,7 +33213,7 @@
           "mutable": false,
           "attr": "dot",
           "reflectToAttr": false,
-          "docs": "A char which will be used as a decimal separator.",
+          "docs": "A char which will be used as a decimal separator in the displayed value. While editing, the decimal separator of the browser is used.",
           "docsTags": [
             {
               "name": "default",
